@@ -4230,7 +4230,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
     type _DEOBF_WARNING_1 = nil -- [DEOBF WARNING: irreducible CFG with 641 blocks at pc=4959]
     local _pc = 4959
     while true do
-        local _deobf_else_14 = false
+        local _deobf_else_13 = false
         if _pc <= 4701 then
             if _pc <= 1893 then
                 if _pc <= 866 then
@@ -4295,7 +4295,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 149
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 148 then
@@ -4370,7 +4370,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 358
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -4433,7 +4433,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 1480
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 372 then
@@ -4454,7 +4454,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         local function _cfg_scc_1(_pc_h4)
                                             type _DEOBF_WARNING_4 = nil -- [DEOBF WARNING: irreducible CFG with 145 blocks]
                                             while true do
-                                                local _deobf_else_13 = false
+                                                local _deobf_else_12 = false
                                                 if _pc_h4 <= 667 then
                                                     if _pc_h4 <= 375 then
                                                         if _pc_h4 <= 189 then
@@ -4510,7 +4510,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 37
                                                                     _pc_h4 = 524
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 105 then
@@ -4563,7 +4563,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         _pc_h4 = 171
                                                                     end
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         else
@@ -4619,7 +4619,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 14
                                                                     _pc_h4 = 434
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 311 then
@@ -4673,7 +4673,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         _pc_h4 = 478
                                                                     end
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         end
@@ -4732,7 +4732,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 24
                                                                     _pc_h4 = 1120
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 467 then
@@ -4822,7 +4822,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         _pc_h4 = 1310
                                                                     end
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         else
@@ -4870,7 +4870,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         _pc_h4 = 608
                                                                     end
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 617 then
@@ -4924,7 +4924,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 27
                                                                     _pc_h4 = 946
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         end
@@ -4985,7 +4985,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 30
                                                                     _pc_h4 = 1315
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 798 then
@@ -5036,7 +5036,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 17
                                                                     _pc_h4 = 746
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         else
@@ -5090,7 +5090,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 23
                                                                     _pc_h4 = 954
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 939 then
@@ -5153,7 +5153,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         _pc_h4 = 313
                                                                     end
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         end
@@ -5210,7 +5210,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         _pc_h4 = 974
                                                                     end
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 1101 then
@@ -5227,8 +5227,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r4 = r28
                                                                     l1_r18 = bit32.bxor(1524780129, 1419155689)
                                                                     l1_r17 = l1_r4(l1_r18, l1_r19, "Connect")
-                                                                    l1_r15 = r22(l1_r16, l1_r19)
                                                                     l1_r3 = l1_r17
+                                                                    l1_r15 = r22(l1_r16, l1_r19)
                                                                     l1_r8 = l1_r15
                                                                     if l1_r8 then
                                                                         _pc_h4 = 1062
@@ -5270,7 +5270,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r13 = not r103[not l1_r13]
                                                                     _pc_h4 = 1273
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         else
@@ -5333,7 +5333,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l1_r8 = 44
                                                                     _pc_h4 = 915
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             else
                                                                 if _pc_h4 == 1293 then
@@ -5405,13 +5405,13 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         _pc_h4 = 1008
                                                                     end
                                                                 else
-                                                                    _deobf_else_13 = true
+                                                                    _deobf_else_12 = true
                                                                 end
                                                             end
                                                         end
                                                     end
                                                 end
-                                                if _deobf_else_13 then
+                                                if _deobf_else_12 then
                                                     return 0, nil
                                                 end
                                             end
@@ -5460,7 +5460,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                         l1_r4 = coroutine.create
                                                         l1_r5 = 1524780129
                                                         l1_r27 = l1_r5 - 1652295110
-                                                        l1_r32 = l1_r4(function(...)
+                                                        l1_r5 = function(...)
                                                             local l2_r2, l2_r5
                                                             l2_r2 = 2
                                                             while true do
@@ -5498,7 +5498,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l2_r5 = l2_r5(l1_r22)
                                                             end
                                                             return l2_r5
-                                                        end)
+                                                        end
+                                                        l1_r32 = l1_r4(l1_r5)
                                                         l1_r4, l1_r5 = coroutine.resume(l1_r32)
                                                         break
                                                     elseif _pc == 935 then
@@ -5557,7 +5558,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                         l1_r4 = coroutine.create
                                                         l1_r5 = 1524780129
                                                         l1_r27 = l1_r5 - 1652295110
-                                                        l1_r32 = l1_r4(function(...)
+                                                        l1_r5 = function(...)
                                                             local l2_r2, l2_r5
                                                             l2_r2 = 2
                                                             while true do
@@ -5595,7 +5596,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l2_r5 = l2_r5(l1_r22)
                                                             end
                                                             return l2_r5
-                                                        end)
+                                                        end
+                                                        l1_r32 = l1_r4(l1_r5)
                                                         l1_r4, l1_r5 = coroutine.resume(l1_r32)
                                                         break
                                                     elseif _pc_2 == 935 then
@@ -5655,7 +5657,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                     l1_r4 = coroutine.create
                                                     l1_r5 = 1524780129
                                                     l1_r27 = l1_r5 - 1652295110
-                                                    l1_r32 = l1_r4(function(...)
+                                                    l1_r5 = function(...)
                                                         local l2_r2, l2_r5
                                                         l2_r2 = 2
                                                         while true do
@@ -5693,7 +5695,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             l2_r5 = l2_r5(l1_r22)
                                                         end
                                                         return l2_r5
-                                                    end)
+                                                    end
+                                                    l1_r32 = l1_r4(l1_r5)
                                                     l1_r4, l1_r5 = coroutine.resume(l1_r32)
                                                     break
                                                 elseif _pc_3 == 935 then
@@ -5775,7 +5778,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 194
                                     _pc = 9374
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -5835,7 +5838,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 547
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 555 then
@@ -5874,7 +5877,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         local function _cfg_scc_1(_pc_h4)
                                             type _DEOBF_WARNING_4 = nil -- [DEOBF WARNING: irreducible CFG with 71 blocks]
                                             while true do
-                                                local _deobf_else_12 = false
+                                                local _deobf_else_11 = false
                                                 if _pc_h4 <= 320 then
                                                     if _pc_h4 <= 178 then
                                                         if _pc_h4 <= 62 then
@@ -5929,7 +5932,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc_h4 = 74
                                                                 end
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         else
                                                             if _pc_h4 == 74 then
@@ -5985,7 +5988,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r15 = 23
                                                                 _pc_h4 = 37
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         end
                                                     else
@@ -6046,7 +6049,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc_h4 = 258
                                                                 end
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         else
                                                             if _pc_h4 == 249 then
@@ -6098,7 +6101,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc_h4 = 365
                                                                 end
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         end
                                                     end
@@ -6168,7 +6171,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc_h4 = 330
                                                                 end
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         else
                                                             if _pc_h4 == 377 then
@@ -6214,7 +6217,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc_h4 = 25
                                                                 end
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         end
                                                     else
@@ -6266,7 +6269,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc_h4 = 524
                                                                 end
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         else
                                                             if _pc_h4 == 555 then
@@ -6321,12 +6324,12 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r15 = 17
                                                                 _pc_h4 = 249
                                                             else
-                                                                _deobf_else_12 = true
+                                                                _deobf_else_11 = true
                                                             end
                                                         end
                                                     end
                                                 end
-                                                if _deobf_else_12 then
+                                                if _deobf_else_11 then
                                                     return 0, nil
                                                 end
                                             end
@@ -6552,7 +6555,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         break
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -6641,7 +6644,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 755
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 755 then
@@ -6712,7 +6715,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         break
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -6777,7 +6780,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 3
                                     _pc = 605
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 1099 then
@@ -6847,7 +6850,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r29 = r4
                                     _pc = 5980
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -6912,7 +6915,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 795
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 1313 then
@@ -6995,7 +6998,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r85 = {}
                                     _pc = 351
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -7067,7 +7070,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 140
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 1512 then
@@ -7122,7 +7125,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 1608
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -7202,7 +7205,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 20
                                     _pc = 1538
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 1816 then
@@ -7266,7 +7269,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r21 = 48
                                     _pc = 8894
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -7374,7 +7377,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 2215
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 2215 then
@@ -7443,7 +7446,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 1407
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -7514,7 +7517,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                     local function _cfg_scc_1(_pc_h4)
                                                         type _DEOBF_WARNING_4 = nil -- [DEOBF WARNING: irreducible CFG with 52 blocks]
                                                         while true do
-                                                            local _deobf_else_11 = false
+                                                            local _deobf_else_10 = false
                                                             if _pc_h4 <= 375 then
                                                                 if _pc_h4 <= 106 then
                                                                     if _pc_h4 == 18 then
@@ -7603,7 +7606,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r28 = 23
                                                                         _pc_h4 = 433
                                                                     else
-                                                                        _deobf_else_11 = true
+                                                                        _deobf_else_10 = true
                                                                     end
                                                                 else
                                                                     if _pc_h4 == 118 then
@@ -7618,10 +7621,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r4 = bit32.band(3885128322 * l2_r19, 4294967295)
                                                                         l2_r9 = bit32.bnot(l2_r19)
                                                                         l2_r10 = bit32.bor(542410572, l2_r19)
+                                                                        l2_r5 = bit32.band(3885128322 * bit32.bor(l2_r9, 3752556723), 4294967295)
                                                                         l2_r9 = bit32.band(3885128322 * bit32.bxor(l2_r10, 3752556723), 4294967295)
-                                                                        l2_r4 = l2_r4 + (bit32.band(3885128322 * bit32.bor(l2_r9, 3752556723), 4294967295) + l2_r9)
-                                                                        l2_r22 = bit32.bor(2147483647, l2_r19)
+                                                                        l2_r4 = l2_r4 + (l2_r5 + l2_r9)
                                                                         l2_r20 = l2_r2 + l2_r4
+                                                                        l2_r22 = bit32.bor(2147483647, l2_r19)
                                                                         l2_r21 = l2_r1 + bit32.band(3028041059 * l2_r19, 4294967295)
                                                                         l2_r2 = bit32.band(l2_r10, l2_r22)
                                                                         l2_r15 = 6
@@ -7629,11 +7633,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r38 = 3028041059
                                                                         _pc_h4 = 133
                                                                     elseif _pc_h4 == 133 then
-                                                                        l2_r21 = bit32.bxor(bit32.band(2147483647, l2_r19), 3752556723)
                                                                         l2_r1 = bit32.band(4232242677 * (l2_r20 - (l2_r21 + (l2_r24 + (bit32.band(l2_r38 * l2_r22, 4294967295) + bit32.band(1266926237 * bit32.bor(l2_r19, 1605073075), 4294967295))))), 4294967295)
+                                                                        l2_r21 = bit32.bxor(bit32.band(2147483647, l2_r19), 3752556723)
                                                                         l2_r2 = bit32.band(3520674423 * bit32.band(3752556723 * l2_r21, 4294967295), 4294967295) + 1548585746
-                                                                        l2_r4 = bit32.band(2746381549 * l2_r21, 4294967295)
                                                                         l2_r22 = l2_r2 + 3294780792
+                                                                        l2_r4 = bit32.band(2746381549 * l2_r21, 4294967295)
                                                                         l2_r24 = bit32.band(3520674423 * bit32.band(4294967295 * l2_r21, 4294967295), 4294967295) + l2_r4
                                                                         l2_r15 = 10
                                                                         l2_r20 = 13490503850
@@ -7657,8 +7661,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         end
                                                                     elseif _pc_h4 == 211 then
                                                                         l2_r2 = l2_r36[5]
-                                                                        l2_r2 = l2_r2 <= 0
                                                                         l2_r1 = l2_r36[2] + l2_r2
+                                                                        l2_r2 = l2_r2 <= 0
                                                                         l2_r4 = l2_r36[1]
                                                                         l2_r5 = not l2_r2
                                                                         l2_r9 = l2_r1 >= l2_r4
@@ -7732,7 +7736,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                             _pc_h4 = 433
                                                                         end
                                                                     else
-                                                                        _deobf_else_11 = true
+                                                                        _deobf_else_10 = true
                                                                     end
                                                                 end
                                                             else
@@ -7748,9 +7752,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         end
                                                                     elseif _pc_h4 == 399 then
                                                                         l2_r2 = l2_r36[1]
+                                                                        l2_r1 = l2_r36[2] + l2_r2
                                                                         l2_r2 = l2_r2 <= 0
                                                                         l2_r4 = l2_r36[3]
-                                                                        l2_r1 = l2_r36[2] + l2_r2
                                                                         l2_r5 = not l2_r2
                                                                         l2_r9 = l2_r1 >= l2_r4
                                                                         l2_r4 = l2_r1 <= l2_r4
@@ -7824,7 +7828,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                             _pc_h4 = 118
                                                                         end
                                                                     else
-                                                                        _deobf_else_11 = true
+                                                                        _deobf_else_10 = true
                                                                     end
                                                                 else
                                                                     if _pc_h4 == 532 then
@@ -7893,8 +7897,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r2 = l2_r18 + bit32.band(l2_r19 * l2_r1, 4294967295)
                                                                         l2_r4 = bit32.band(2010599405 * l2_r17, 4294967295)
                                                                         l2_r5 = bit32.band(2284367891 * bit32.band(l2_r17, 2147483648), 4294967295)
-                                                                        l2_r9 = bit32.bxor(l2_r17, l2_r20)
                                                                         l2_r2 = l2_r2 + (l2_r4 + l2_r5)
+                                                                        l2_r9 = bit32.bxor(l2_r17, l2_r20)
                                                                         l2_r1 = 426062611 + bit32.band(426062611 * l2_r1, 4294967295)
                                                                         l2_r4 = bit32.band(426062612 * l2_r17, 4294967295) + bit32.band(3868904684 * l2_r9, 4294967295)
                                                                         l2_r1 = l2_r2 - (l2_r1 + l2_r4)
@@ -7961,22 +7965,22 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r19 = 2010599404
                                                                         _pc_h4 = 606
                                                                     else
-                                                                        _deobf_else_11 = true
+                                                                        _deobf_else_10 = true
                                                                     end
                                                                 end
                                                             end
-                                                            if _deobf_else_11 then
+                                                            if _deobf_else_10 then
                                                                 return 0, nil
                                                             end
                                                         end
                                                     end
                                                     l2_r25, l2_r26, l2_r27, l2_r28, l2_r29 = ...
+                                                    l2_r17 = l2_r22
+                                                    l2_r18 = l2_r22
                                                     l2_r15 = 12
                                                     l2_r6 = l2_r37
                                                     l2_r7 = l2_r24
                                                     l2_r16 = l2_r41
-                                                    l2_r17 = l2_r22
-                                                    l2_r18 = l2_r22
                                                     l2_r19 = l2_r41
                                                     l2_r20 = l2_r24
                                                     l2_r21 = l2_r40
@@ -8103,7 +8107,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         local function _cfg_scc_1(_pc_h4)
                                                                             type _DEOBF_WARNING_4 = nil -- [DEOBF WARNING: irreducible CFG with 52 blocks]
                                                                             while true do
-                                                                                local _deobf_else_10 = false
+                                                                                local _deobf_else_9 = false
                                                                                 if _pc_h4 <= 375 then
                                                                                     if _pc_h4 <= 106 then
                                                                                         if _pc_h4 == 18 then
@@ -8192,7 +8196,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             l2_r28 = 23
                                                                                             _pc_h4 = 433
                                                                                         else
-                                                                                            _deobf_else_10 = true
+                                                                                            _deobf_else_9 = true
                                                                                         end
                                                                                     else
                                                                                         if _pc_h4 == 118 then
@@ -8207,10 +8211,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             l2_r4 = bit32.band(3885128322 * l2_r19, 4294967295)
                                                                                             l2_r9 = bit32.bnot(l2_r19)
                                                                                             l2_r10 = bit32.bor(542410572, l2_r19)
+                                                                                            l2_r5 = bit32.band(3885128322 * bit32.bor(l2_r9, 3752556723), 4294967295)
                                                                                             l2_r9 = bit32.band(3885128322 * bit32.bxor(l2_r10, 3752556723), 4294967295)
-                                                                                            l2_r4 = l2_r4 + (bit32.band(3885128322 * bit32.bor(l2_r9, 3752556723), 4294967295) + l2_r9)
-                                                                                            l2_r22 = bit32.bor(2147483647, l2_r19)
+                                                                                            l2_r4 = l2_r4 + (l2_r5 + l2_r9)
                                                                                             l2_r20 = l2_r2 + l2_r4
+                                                                                            l2_r22 = bit32.bor(2147483647, l2_r19)
                                                                                             l2_r21 = l2_r1 + bit32.band(3028041059 * l2_r19, 4294967295)
                                                                                             l2_r2 = bit32.band(l2_r10, l2_r22)
                                                                                             l2_r15 = 6
@@ -8218,11 +8223,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             l2_r38 = 3028041059
                                                                                             _pc_h4 = 133
                                                                                         elseif _pc_h4 == 133 then
-                                                                                            l2_r21 = bit32.bxor(bit32.band(2147483647, l2_r19), 3752556723)
                                                                                             l2_r1 = bit32.band(4232242677 * (l2_r20 - (l2_r21 + (l2_r24 + (bit32.band(l2_r38 * l2_r22, 4294967295) + bit32.band(1266926237 * bit32.bor(l2_r19, 1605073075), 4294967295))))), 4294967295)
+                                                                                            l2_r21 = bit32.bxor(bit32.band(2147483647, l2_r19), 3752556723)
                                                                                             l2_r2 = bit32.band(3520674423 * bit32.band(3752556723 * l2_r21, 4294967295), 4294967295) + 1548585746
-                                                                                            l2_r4 = bit32.band(2746381549 * l2_r21, 4294967295)
                                                                                             l2_r22 = l2_r2 + 3294780792
+                                                                                            l2_r4 = bit32.band(2746381549 * l2_r21, 4294967295)
                                                                                             l2_r24 = bit32.band(3520674423 * bit32.band(4294967295 * l2_r21, 4294967295), 4294967295) + l2_r4
                                                                                             l2_r15 = 10
                                                                                             l2_r20 = 13490503850
@@ -8246,8 +8251,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             end
                                                                                         elseif _pc_h4 == 211 then
                                                                                             l2_r2 = l2_r36[5]
-                                                                                            l2_r2 = l2_r2 <= 0
                                                                                             l2_r1 = l2_r36[2] + l2_r2
+                                                                                            l2_r2 = l2_r2 <= 0
                                                                                             l2_r4 = l2_r36[1]
                                                                                             l2_r5 = not l2_r2
                                                                                             l2_r9 = l2_r1 >= l2_r4
@@ -8321,7 +8326,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                                 _pc_h4 = 433
                                                                                             end
                                                                                         else
-                                                                                            _deobf_else_10 = true
+                                                                                            _deobf_else_9 = true
                                                                                         end
                                                                                     end
                                                                                 else
@@ -8337,9 +8342,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             end
                                                                                         elseif _pc_h4 == 399 then
                                                                                             l2_r2 = l2_r36[1]
+                                                                                            l2_r1 = l2_r36[2] + l2_r2
                                                                                             l2_r2 = l2_r2 <= 0
                                                                                             l2_r4 = l2_r36[3]
-                                                                                            l2_r1 = l2_r36[2] + l2_r2
                                                                                             l2_r5 = not l2_r2
                                                                                             l2_r9 = l2_r1 >= l2_r4
                                                                                             l2_r4 = l2_r1 <= l2_r4
@@ -8413,7 +8418,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                                 _pc_h4 = 118
                                                                                             end
                                                                                         else
-                                                                                            _deobf_else_10 = true
+                                                                                            _deobf_else_9 = true
                                                                                         end
                                                                                     else
                                                                                         if _pc_h4 == 532 then
@@ -8482,8 +8487,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             l2_r2 = l2_r18 + bit32.band(l2_r19 * l2_r1, 4294967295)
                                                                                             l2_r4 = bit32.band(2010599405 * l2_r17, 4294967295)
                                                                                             l2_r5 = bit32.band(2284367891 * bit32.band(l2_r17, 2147483648), 4294967295)
-                                                                                            l2_r9 = bit32.bxor(l2_r17, l2_r20)
                                                                                             l2_r2 = l2_r2 + (l2_r4 + l2_r5)
+                                                                                            l2_r9 = bit32.bxor(l2_r17, l2_r20)
                                                                                             l2_r1 = 426062611 + bit32.band(426062611 * l2_r1, 4294967295)
                                                                                             l2_r4 = bit32.band(426062612 * l2_r17, 4294967295) + bit32.band(3868904684 * l2_r9, 4294967295)
                                                                                             l2_r1 = l2_r2 - (l2_r1 + l2_r4)
@@ -8550,22 +8555,22 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             l2_r19 = 2010599404
                                                                                             _pc_h4 = 606
                                                                                         else
-                                                                                            _deobf_else_10 = true
+                                                                                            _deobf_else_9 = true
                                                                                         end
                                                                                     end
                                                                                 end
-                                                                                if _deobf_else_10 then
+                                                                                if _deobf_else_9 then
                                                                                     return 0, nil
                                                                                 end
                                                                             end
                                                                         end
                                                                         l2_r25, l2_r26, l2_r27, l2_r28, l2_r29 = ...
+                                                                        l2_r17 = l2_r22
+                                                                        l2_r18 = l2_r22
                                                                         l2_r15 = 12
                                                                         l2_r6 = l2_r37
                                                                         l2_r7 = l2_r24
                                                                         l2_r16 = l2_r41
-                                                                        l2_r17 = l2_r22
-                                                                        l2_r18 = l2_r22
                                                                         l2_r19 = l2_r41
                                                                         l2_r20 = l2_r24
                                                                         l2_r21 = l2_r40
@@ -8905,7 +8910,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         type _DEOBF_WARNING_1 = nil -- [DEOBF WARNING: irreducible CFG with 35 blocks at pc=106]
                                         local _pc = 106
                                         while true do
-                                            local _deobf_else_9 = false
+                                            local _deobf_else_8 = false
                                             if _pc <= 152 then
                                                 if _pc <= 70 then
                                                     if _pc == 11 then
@@ -8951,7 +8956,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             _pc = 51
                                                         end
                                                     else
-                                                        _deobf_else_9 = true
+                                                        _deobf_else_8 = true
                                                     end
                                                 else
                                                     if _pc == 82 then
@@ -9006,7 +9011,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                         l1_r1 = 7
                                                         _pc = 270
                                                     else
-                                                        _deobf_else_9 = true
+                                                        _deobf_else_8 = true
                                                     end
                                                 end
                                             else
@@ -9068,7 +9073,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             _pc = 106
                                                         end
                                                     else
-                                                        _deobf_else_9 = true
+                                                        _deobf_else_8 = true
                                                     end
                                                 else
                                                     if _pc == 228 then
@@ -9126,11 +9131,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             _pc = 222
                                                         end
                                                     else
-                                                        _deobf_else_9 = true
+                                                        _deobf_else_8 = true
                                                     end
                                                 end
                                             end
-                                            if _deobf_else_9 then
+                                            if _deobf_else_8 then
                                                 break
                                             end
                                         end
@@ -9162,8 +9167,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r67 = function(...)
                                         local l1_r1, l1_r2, l1_r3, l1_r4, l1_r5, l1_r7, l1_r9, l1_r11, l1_r12, l1_r13, l1_r14, l1_r15, l1_r16, l1_r17, l1_r18, l1_r20, l1_r21, l1_r22, l1_r24, l1_r26
                                         l1_r11, l1_r12 = ...
-                                        l1_r9 = 4
                                         l1_r20 = l1_r24
+                                        l1_r9 = 4
                                         l1_r21 = l1_r7
                                         l1_r22 = l1_r16
                                         l1_r24 = l1_r26
@@ -9250,11 +9255,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                         end
                                                     elseif _pc == 101 then
                                                         l1_r2 = l1_r15[3]
-                                                        l1_r3 = l1_r15[4]
                                                         l1_r1 = l1_r15[1] + l1_r2
+                                                        l1_r3 = l1_r15[4]
                                                         l1_r2 = l1_r2 <= 0
-                                                        l1_r4 = not l1_r2
                                                         l1_r7 = l1_r1 >= l1_r3
+                                                        l1_r4 = not l1_r2
                                                         l1_r3 = l1_r1 <= l1_r3
                                                         if l1_r2 then
                                                             _pc = 39
@@ -9334,7 +9339,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                         l1_r2 = bit32.band(4294967295 * bit32.bnot(bit32.bxor(l1_r12, 155921828)), 4294967295)
                                                         l1_r3 = bit32.band(l1_r11, 4294967295)
                                                         l1_r1 = l1_r1 + l1_r2
-                                                        l1_r2 = bit32.band(1654568726 * l1_r3, 4294967295) + bit32.band(1654568726 * bit32.bnot(l1_r3), 4294967295)
+                                                        l1_r2 = bit32.band(1654568726 * l1_r3, 4294967295)
+                                                        l1_r2 = l1_r2 + bit32.band(1654568726 * bit32.bnot(l1_r3), 4294967295)
                                                         l1_r9 = 2
                                                         l1_r24 = bit32.band(l1_r1 + l1_r2, 4294967295)
                                                         break
@@ -9459,11 +9465,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                         end
                                                     elseif _pc == 101 then
                                                         l1_r2 = l1_r15[3]
-                                                        l1_r3 = l1_r15[4]
                                                         l1_r1 = l1_r15[1] + l1_r2
+                                                        l1_r3 = l1_r15[4]
                                                         l1_r2 = l1_r2 <= 0
-                                                        l1_r4 = not l1_r2
                                                         l1_r7 = l1_r1 >= l1_r3
+                                                        l1_r4 = not l1_r2
                                                         l1_r3 = l1_r1 <= l1_r3
                                                         if l1_r2 then
                                                             _pc = 39
@@ -9543,7 +9549,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                         l1_r2 = bit32.band(4294967295 * bit32.bnot(bit32.bxor(l1_r12, 155921828)), 4294967295)
                                                         l1_r3 = bit32.band(l1_r11, 4294967295)
                                                         l1_r1 = l1_r1 + l1_r2
-                                                        l1_r2 = bit32.band(1654568726 * l1_r3, 4294967295) + bit32.band(1654568726 * bit32.bnot(l1_r3), 4294967295)
+                                                        l1_r2 = bit32.band(1654568726 * l1_r3, 4294967295)
+                                                        l1_r2 = l1_r2 + bit32.band(1654568726 * bit32.bnot(l1_r3), 4294967295)
                                                         l1_r9 = 2
                                                         l1_r24 = bit32.band(l1_r1 + l1_r2, 4294967295)
                                                         break
@@ -9626,7 +9633,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4795
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 2704 then
@@ -9690,7 +9697,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4810
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -9841,7 +9848,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 3040
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 3184 then
@@ -9895,7 +9902,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 2969
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -9974,7 +9981,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 3572
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 3418 then
@@ -10045,9 +10052,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                     _pc_h4 = 143
                                                 elseif _pc_h4 == 54 then
                                                     l1_r3 = l1_r4[1]
+                                                    l1_r2 = l1_r4[5] + l1_r3
                                                     l1_r3 = l1_r3 <= 0
                                                     l1_r5 = l1_r4[4]
-                                                    l1_r2 = l1_r4[5] + l1_r3
                                                     l1_r6 = not l1_r3
                                                     l1_r7 = l1_r2 >= l1_r5
                                                     l1_r5 = l1_r2 <= l1_r5
@@ -10262,15 +10269,15 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         type _DEOBF_WARNING_1 = nil -- [DEOBF WARNING: irreducible CFG with 197 blocks at pc=455]
                                         local _pc = 455
                                         while true do
-                                            local _deobf_else_8 = false
+                                            local _deobf_else_7 = false
                                             if _pc <= 1089 then
                                                 if _pc <= 521 then
                                                     if _pc <= 223 then
                                                         if _pc <= 107 then
                                                             if _pc == 1 then
                                                                 l1_r3 = l1_r1[1]
-                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r2 = l1_r1[4] + l1_r3
+                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r4 = l1_r1[5]
                                                                 l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
@@ -10352,7 +10359,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 116
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 108 then
@@ -10432,7 +10439,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 279
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     else
@@ -10489,8 +10496,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 309 then
                                                                 l1_r3 = l1_r1[4]
-                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r2 = l1_r1[5] + l1_r3
+                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r4 = l1_r1[3]
                                                                 l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
@@ -10514,7 +10521,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 824
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 406 then
@@ -10526,11 +10533,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 425 then
                                                                 l1_r3 = l1_r1[4]
-                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r2 = l1_r1[2] + l1_r3
+                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r4 = l1_r1[1]
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 557
@@ -10551,11 +10558,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 441 then
                                                                 l1_r3 = l1_r1[5]
-                                                                l1_r4 = l1_r1[2]
                                                                 l1_r2 = l1_r1[1] + l1_r3
+                                                                l1_r4 = l1_r1[2]
                                                                 l1_r3 = l1_r3 <= 0
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 1905
@@ -10601,7 +10608,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r12 = 256
                                                                 _pc = 1108
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     end
@@ -10673,7 +10680,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r8 = 2
                                                                 _pc = 1143
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 670 then
@@ -10753,11 +10760,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 793 then
                                                                 l1_r3 = l1_r1[5]
-                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r2 = l1_r1[4] + l1_r3
+                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r4 = l1_r1[3]
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 569
@@ -10765,7 +10772,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 750
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     else
@@ -10855,7 +10862,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 1115
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 899 then
@@ -10971,7 +10978,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 1006
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     end
@@ -11037,11 +11044,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 1143 then
                                                                 l1_r3 = l1_r1[2]
-                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r2 = l1_r1[1] + l1_r3
+                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r4 = l1_r1[5]
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 1192
@@ -11076,7 +11083,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r6 = l1_r4
                                                                 _pc = 1177
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 1182 then
@@ -11142,11 +11149,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 1264 then
                                                                 l1_r3 = l1_r1[3]
-                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r2 = l1_r1[4] + l1_r3
+                                                                l1_r3 = l1_r3 <= 0
                                                                 l1_r4 = l1_r1[5]
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 1257
@@ -11157,7 +11164,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r6 = l1_r4
                                                                 _pc = 1232
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     else
@@ -11223,11 +11230,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 1391 then
                                                                 l1_r3 = l1_r1[5]
-                                                                l1_r4 = l1_r1[1]
                                                                 l1_r2 = l1_r1[3] + l1_r3
+                                                                l1_r4 = l1_r1[1]
                                                                 l1_r3 = l1_r3 <= 0
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 107
@@ -11239,7 +11246,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r8 = 58
                                                                 _pc = 1391
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 1460 then
@@ -11316,7 +11323,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r14 = l1_r2
                                                                 _pc = 2017
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     end
@@ -11343,11 +11350,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 end
                                                             elseif _pc == 1627 then
                                                                 l1_r3 = l1_r1[5]
-                                                                l1_r4 = l1_r1[1]
                                                                 l1_r2 = l1_r1[2] + l1_r3
+                                                                l1_r4 = l1_r1[1]
                                                                 l1_r3 = l1_r3 <= 0
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 1636
@@ -11412,7 +11419,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r8 = 62
                                                                 _pc = 441
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 1712 then
@@ -11457,11 +11464,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 1006
                                                             elseif _pc == 1765 then
                                                                 l1_r3 = l1_r1[3]
-                                                                l1_r4 = l1_r1[4]
                                                                 l1_r2 = l1_r1[2] + l1_r3
+                                                                l1_r4 = l1_r1[4]
                                                                 l1_r3 = l1_r3 <= 0
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 1750
@@ -11498,7 +11505,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     break
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     else
@@ -11519,11 +11526,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 670
                                                             elseif _pc == 1826 then
                                                                 l1_r3 = l1_r1[1]
-                                                                l1_r4 = l1_r1[3]
                                                                 l1_r2 = l1_r1[5] + l1_r3
+                                                                l1_r4 = l1_r1[3]
                                                                 l1_r3 = l1_r3 <= 0
-                                                                l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
+                                                                l1_r5 = not l1_r3
                                                                 l1_r4 = l1_r2 <= l1_r4
                                                                 if l1_r3 then
                                                                     _pc = 1669
@@ -11578,7 +11585,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 531
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         else
                                                             if _pc == 1912 then
@@ -11684,18 +11691,18 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc = 125
                                                                 end
                                                             else
-                                                                _deobf_else_8 = true
+                                                                _deobf_else_7 = true
                                                             end
                                                         end
                                                     end
                                                 end
                                             end
-                                            if _deobf_else_8 then
+                                            if _deobf_else_7 then
                                                 break
                                             end
                                         end
                                         while true do
-                                            local _deobf_else_7 = false
+                                            local _deobf_else_6 = false
                                             if _pc <= 1247 then
                                                 if _pc <= 745 then
                                                     if _pc <= 591 then
@@ -11750,7 +11757,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             l1_r8 = 4
                                                             _pc = 1311
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     else
                                                         if _pc == 598 then
@@ -11811,7 +11818,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             l1_r8 = 20
                                                             _pc = 1875
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     end
                                                 else
@@ -11833,8 +11840,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             _pc = 725
                                                         elseif _pc == 764 then
                                                             l1_r3 = l1_r1[4]
-                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r2 = l1_r1[2] + l1_r3
+                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r4 = l1_r1[3]
                                                             l1_r5 = not l1_r3
                                                             l1_r6 = l1_r2 >= l1_r4
@@ -11846,11 +11853,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             end
                                                         elseif _pc == 773 then
                                                             l1_r3 = l1_r1[1]
-                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r2 = l1_r1[3] + l1_r3
+                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r4 = l1_r1[5]
-                                                            l1_r5 = not l1_r3
                                                             l1_r6 = l1_r2 >= l1_r4
+                                                            l1_r5 = not l1_r3
                                                             l1_r4 = l1_r2 <= l1_r4
                                                             if l1_r3 then
                                                                 _pc = 758
@@ -11885,7 +11892,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 790
                                                             end
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     else
                                                         if _pc == 835 then
@@ -11945,8 +11952,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             end
                                                         elseif _pc == 1234 then
                                                             l1_r3 = l1_r1[5]
-                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r2 = l1_r1[2] + l1_r3
+                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r4 = l1_r1[1]
                                                             l1_r5 = not l1_r3
                                                             l1_r6 = l1_r2 >= l1_r4
@@ -11964,7 +11971,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 1359
                                                             end
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     end
                                                 end
@@ -12003,9 +12010,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             end
                                                         elseif _pc == 1311 then
                                                             l1_r3 = l1_r1[3]
+                                                            l1_r2 = l1_r1[4] + l1_r3
                                                             l1_r3 = l1_r3 <= 0
                                                             l1_r4 = l1_r1[5]
-                                                            l1_r2 = l1_r1[4] + l1_r3
                                                             l1_r5 = not l1_r3
                                                             l1_r6 = l1_r2 >= l1_r4
                                                             l1_r4 = l1_r2 <= l1_r4
@@ -12028,7 +12035,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 1294
                                                             end
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     else
                                                         if _pc == 1347 then
@@ -12070,11 +12077,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             _pc = 1516
                                                         elseif _pc == 1516 then
                                                             l1_r3 = l1_r1[5]
-                                                            l1_r4 = l1_r1[2]
                                                             l1_r2 = l1_r1[1] + l1_r3
+                                                            l1_r4 = l1_r1[2]
                                                             l1_r3 = l1_r3 <= 0
-                                                            l1_r5 = not l1_r3
                                                             l1_r6 = l1_r2 >= l1_r4
+                                                            l1_r5 = not l1_r3
                                                             l1_r4 = l1_r2 <= l1_r4
                                                             if l1_r3 then
                                                                 _pc = 1527
@@ -12082,7 +12089,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 1525
                                                             end
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     end
                                                 else
@@ -12122,11 +12129,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             end
                                                         elseif _pc == 1574 then
                                                             l1_r3 = l1_r1[5]
-                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r2 = l1_r1[3] + l1_r3
+                                                            l1_r3 = l1_r3 <= 0
                                                             l1_r4 = l1_r1[1]
-                                                            l1_r5 = not l1_r3
                                                             l1_r6 = l1_r2 >= l1_r4
+                                                            l1_r5 = not l1_r3
                                                             l1_r4 = l1_r2 <= l1_r4
                                                             if l1_r3 then
                                                                 _pc = 1594
@@ -12148,7 +12155,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 1607
                                                             end
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     else
                                                         if _pc == 1594 then
@@ -12224,22 +12231,23 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             _pc = 1311
                                                         elseif _pc == 2065 then
                                                             l1_r2 = 1
+                                                            l1_r5 = l1_r1[5]
                                                             l1_r8 = 42
                                                             l1_r1 = {
                                                                 l1_r2,
                                                                 l1_r32,
                                                                 1 - l1_r2,
-                                                                l1_r1[5],
+                                                                l1_r5,
                                                                 l1_r10
                                                             }
                                                             _pc = 773
                                                         else
-                                                            _deobf_else_7 = true
+                                                            _deobf_else_6 = true
                                                         end
                                                     end
                                                 end
                                             end
-                                            if _deobf_else_7 then
+                                            if _deobf_else_6 then
                                                 break
                                             end
                                         end
@@ -12350,11 +12358,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         l1_r27 = l1_r24
                                         while true do
                                             l1_r7 = l1_r27[4]
-                                            l1_r8 = l1_r27[1]
                                             l1_r1 = l1_r27[5] + l1_r7
+                                            l1_r8 = l1_r27[1]
                                             l1_r7 = l1_r7 <= 0
-                                            l1_r12 = not l1_r7
                                             l1_r20 = l1_r1 >= l1_r8
+                                            l1_r12 = not l1_r7
                                             l1_r8 = l1_r1 <= l1_r8
                                             if l1_r7 then
                                                 if l1_r12 then
@@ -12466,7 +12474,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 3651
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -12551,7 +12559,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 215
                                     _pc = 8031
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 3822 then
@@ -12620,7 +12628,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4144
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -12716,7 +12724,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4115
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 4122 then
@@ -12787,7 +12795,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r29 = utf8.nfcnormalize
                                     _pc = 2969
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -12818,7 +12826,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         local function _cfg_scc_1(_pc_h4)
                                             type _DEOBF_WARNING_4 = nil -- [DEOBF WARNING: irreducible CFG with 46 blocks]
                                             while true do
-                                                local _deobf_else_6 = false
+                                                local _deobf_else_5 = false
                                                 if _pc_h4 <= 525 then
                                                     if _pc_h4 <= 230 then
                                                         if _pc_h4 == 11 then
@@ -12940,7 +12948,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc_h4 = 940
                                                             end
                                                         else
-                                                            _deobf_else_6 = true
+                                                            _deobf_else_5 = true
                                                         end
                                                     else
                                                         if _pc_h4 == 234 then
@@ -13084,7 +13092,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             l1_r55 = 17
                                                             _pc_h4 = 965
                                                         else
-                                                            _deobf_else_6 = true
+                                                            _deobf_else_5 = true
                                                         end
                                                     end
                                                 else
@@ -13108,6 +13116,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             l1_r1 = l1_r17 * l1_r9
                                                             l1_r1 = l1_r17 / l1_r9
                                                             l1_r1 = l1_r17 // l1_r9
+                                                            l1_r1 = -l1_r17
                                                             l1_r55 = 3
                                                             l1_r17 = Vector2.new(0.25942155718803406, 0.564276397228241)
                                                             l1_r9 = Vector2.new(0.0934479683637619, 0.5853152275085449)
@@ -13206,7 +13215,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             l1_r9 = pairs(l1_r17)
                                                             _pc_h4 = 55
                                                         else
-                                                            _deobf_else_6 = true
+                                                            _deobf_else_5 = true
                                                         end
                                                     else
                                                         if _pc_h4 == 822 then
@@ -13350,18 +13359,18 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             l1_r1 = r61
                                                             l1_r5 = -0.9184823916651463
                                                             l1_r6 = 77
-                                                            l1_r1 = l1_r3.Scale
                                                             l1_r4 = l1_r1(l1_r5, l1_r6)
+                                                            l1_r1 = l1_r3.Scale
                                                             l1_r1 = l1_r3.Offset
                                                             l1_r1 = l1_r3 + l1_r4
                                                             l1_r55 = 1
                                                             _pc_h4 = 313
                                                         else
-                                                            _deobf_else_6 = true
+                                                            _deobf_else_5 = true
                                                         end
                                                     end
                                                 end
-                                                if _deobf_else_6 then
+                                                if _deobf_else_5 then
                                                     return 0, nil
                                                 end
                                             end
@@ -13572,315 +13581,377 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r157 = 0
                                     r6 = function(...)
                                         local l1_r1, l1_r2, l1_r4, l1_r7, l1_r8, l1_r10, l1_r12, l1_r14, l1_r18
-                                        local function _cfg_scc_1(_pc_h3)
-                                            type _DEOBF_WARNING_3 = nil -- [DEOBF WARNING: irreducible CFG with 40 blocks]
+                                        local function _cfg_scc_1(_pc_h4)
+                                            type _DEOBF_WARNING_4 = nil -- [DEOBF WARNING: irreducible CFG with 29 blocks]
                                             while true do
-                                                local _deobf_else_5 = false
-                                                if _pc_h3 <= 184 then
-                                                    if _pc_h3 <= 56 then
-                                                        if _pc_h3 == 8 then
-                                                            r106 = (66421 * r106 + 121648559) % 268435456
-                                                            l1_r1 = (1 * r107 + 139160926) % 268435456
-                                                            r107 = l1_r1
-                                                            l1_r7 = 11
-                                                            _pc_h3 = 53
-                                                        elseif _pc_h3 == 19 then
-                                                            if l1_r7 <= 10 then
-                                                                _pc_h3 = 124
-                                                            else
-                                                                _pc_h3 = 122
-                                                            end
-                                                        elseif _pc_h3 == 21 then
-                                                            l1_r7 = 3
-                                                            _pc_h3 = 261
-                                                        elseif _pc_h3 == 23 then
-                                                            l1_r7 = 0
-                                                            _pc_h3 = 235
-                                                        elseif _pc_h3 == 30 then
-                                                            if l1_r7 <= 6 then
-                                                                _pc_h3 = 72
-                                                            else
-                                                                _pc_h3 = 38
-                                                            end
-                                                        elseif _pc_h3 == 38 then
-                                                            if l1_r7 <= 7 then
-                                                                _pc_h3 = 47
-                                                            else
-                                                                _pc_h3 = 130
-                                                            end
-                                                        elseif _pc_h3 == 47 then
-                                                            return 1, table.pack()
-                                                        elseif _pc_h3 == 52 then
-                                                            if l1_r7 then
-                                                                _pc_h3 = 242
-                                                            else
-                                                                _pc_h3 = 23
-                                                            end
-                                                        elseif _pc_h3 == 53 then
-                                                            l1_r7 = r157 == 199
-                                                            if l1_r7 then
-                                                                _pc_h3 = 21
-                                                            else
-                                                                _pc_h3 = 52
-                                                            end
-                                                        elseif _pc_h3 == 56 then
-                                                            l1_r1 = setmetatable({}, { __index = r82 })
-                                                            l1_r4 = l1_r1
-                                                            l1_r10 = false
-                                                            l1_r1 = r104(function()
-                                                                l1_r10 = true
-                                                                local s = l1_r4[nil]
-                                                                r100(78000803, 4)
-                                                                r84 = 187477769
-                                                                r102()
-                                                            end)
-                                                            l1_r2 = not l1_r10
-                                                            if l1_r2 then
-                                                                _pc_h3 = 94
-                                                            else
-                                                                _pc_h3 = 116
-                                                            end
-                                                        else
-                                                            _deobf_else_5 = true
-                                                        end
+                                                if _pc_h4 == 8 then
+                                                    r106 = (66421 * r106 + 121648559) % 268435456
+                                                    l1_r1 = (1 * r107 + 139160926) % 268435456
+                                                    r107 = l1_r1
+                                                    l1_r7 = 11
+                                                    _pc_h4 = 53
+                                                elseif _pc_h4 == 19 then
+                                                    if l1_r7 <= 10 then
+                                                        _pc_h4 = 124
                                                     else
-                                                        if _pc_h3 == 72 then
-                                                            r100(78000803, 4)
-                                                            r84 = 187477769
-                                                            r102()
-                                                            return 1, table.pack()
-                                                        elseif _pc_h3 == 78 then
-                                                            if l1_r7 <= 8 then
-                                                                _pc_h3 = 30
-                                                            else
-                                                                _pc_h3 = 19
-                                                            end
-                                                        elseif _pc_h3 == 94 then
-                                                            l1_r7 = 9
-                                                            _pc_h3 = 150
-                                                        elseif _pc_h3 == 116 then
-                                                            l1_r7 = 4
-                                                            l1_r8 = l1_r1
-                                                            _pc_h3 = 309
-                                                        elseif _pc_h3 == 122 then
-                                                            if l1_r7 <= 11 then
-                                                                _pc_h3 = 53
-                                                            else
-                                                                _pc_h3 = 56
-                                                            end
-                                                        elseif _pc_h3 == 124 then
-                                                            if l1_r7 <= 9 then
-                                                                _pc_h3 = 150
-                                                            else
-                                                                _pc_h3 = 8
-                                                            end
-                                                        elseif _pc_h3 == 130 then
-                                                            r107 = (1 * r107 + 174922882) % 268435456
-                                                            l1_r1 = (557213 * r106 + 226222221) % 268435456
-                                                            r106 = l1_r1
-                                                            l1_r7 = 7
-                                                            _pc_h3 = 47
-                                                        elseif _pc_h3 == 150 then
-                                                            r100(78000803, 4)
-                                                            r84 = 187477769
-                                                            r102()
-                                                            return 1, table.pack()
-                                                        elseif _pc_h3 == 180 then
-                                                            if l1_r7 <= 2 then
-                                                                _pc_h3 = 184
-                                                            else
-                                                                _pc_h3 = 315
-                                                            end
-                                                        elseif _pc_h3 == 184 then
-                                                            if l1_r7 <= 0 then
-                                                                _pc_h3 = 235
-                                                            else
-                                                                _pc_h3 = 207
-                                                            end
-                                                        else
-                                                            _deobf_else_5 = true
-                                                        end
+                                                        _pc_h4 = 122
+                                                    end
+                                                elseif _pc_h4 == 52 then
+                                                    if l1_r7 then
+                                                        _pc_h4 = 242
+                                                    else
+                                                        return 2, 23
+                                                    end
+                                                elseif _pc_h4 == 53 then
+                                                    l1_r7 = r157 == 199
+                                                    if l1_r7 then
+                                                        return 2, 21
+                                                    else
+                                                        _pc_h4 = 52
+                                                    end
+                                                elseif _pc_h4 == 56 then
+                                                    l1_r1 = setmetatable({}, { __index = r82 })
+                                                    l1_r4 = l1_r1
+                                                    l1_r10 = false
+                                                    l1_r1 = r104(function()
+                                                        l1_r10 = true
+                                                        local s = l1_r4[nil]
+                                                        r100(78000803, 4)
+                                                        r84 = 187477769
+                                                        r102()
+                                                    end)
+                                                    l1_r2 = not l1_r10
+                                                    if l1_r2 then
+                                                        return 2, 94
+                                                    else
+                                                        _pc_h4 = 116
+                                                    end
+                                                elseif _pc_h4 == 78 then
+                                                    if l1_r7 <= 8 then
+                                                        return 2, 30
+                                                    else
+                                                        _pc_h4 = 19
+                                                    end
+                                                elseif _pc_h4 == 116 then
+                                                    l1_r7 = 4
+                                                    l1_r8 = l1_r1
+                                                    _pc_h4 = 309
+                                                elseif _pc_h4 == 122 then
+                                                    if l1_r7 <= 11 then
+                                                        _pc_h4 = 53
+                                                    else
+                                                        _pc_h4 = 56
+                                                    end
+                                                elseif _pc_h4 == 124 then
+                                                    if l1_r7 <= 9 then
+                                                        return 2, 150
+                                                    else
+                                                        _pc_h4 = 8
+                                                    end
+                                                elseif _pc_h4 == 180 then
+                                                    if l1_r7 <= 2 then
+                                                        _pc_h4 = 184
+                                                    else
+                                                        _pc_h4 = 315
+                                                    end
+                                                elseif _pc_h4 == 184 then
+                                                    if l1_r7 <= 0 then
+                                                        return 2, 235
+                                                    else
+                                                        _pc_h4 = 207
+                                                    end
+                                                elseif _pc_h4 == 189 then
+                                                    r157 = r157 + 1
+                                                    l1_r7 = r157 == 198
+                                                    if l1_r7 then
+                                                        _pc_h4 = 210
+                                                    else
+                                                        _pc_h4 = 209
+                                                    end
+                                                elseif _pc_h4 == 199 then
+                                                    r100(78000803, 4)
+                                                    r84 = 187477769
+                                                    r102()
+                                                    l1_r7 = 5
+                                                    _pc_h4 = 273
+                                                elseif _pc_h4 == 207 then
+                                                    if l1_r7 <= 1 then
+                                                        _pc_h4 = 189
+                                                    else
+                                                        _pc_h4 = 199
+                                                    end
+                                                elseif _pc_h4 == 209 then
+                                                    if l1_r7 then
+                                                        _pc_h4 = 242
+                                                    else
+                                                        _pc_h4 = 221
+                                                    end
+                                                elseif _pc_h4 == 210 then
+                                                    l1_r7 = 12
+                                                    _pc_h4 = 56
+                                                elseif _pc_h4 == 221 then
+                                                    l1_r7 = 11
+                                                    _pc_h4 = 53
+                                                elseif _pc_h4 == 242 then
+                                                    if l1_r7 <= 5 then
+                                                        _pc_h4 = 180
+                                                    else
+                                                        _pc_h4 = 78
+                                                    end
+                                                elseif _pc_h4 == 255 then
+                                                    if l1_r7 <= 5 then
+                                                        _pc_h4 = 287
+                                                    else
+                                                        _pc_h4 = 78
+                                                    end
+                                                elseif _pc_h4 == 267 then
+                                                    l1_r7 = 10
+                                                    _pc_h4 = 8
+                                                elseif _pc_h4 == 272 then
+                                                    if l1_r7 then
+                                                        _pc_h4 = 242
+                                                    else
+                                                        _pc_h4 = 292
+                                                    end
+                                                elseif _pc_h4 == 273 then
+                                                    l1_r12 = false
+                                                    l1_r14 = function()
+                                                        l1_r12 = true
+                                                        r107 = r107 - r107 % 2 + 1
+                                                        r106 = (969205 * r106 + 267051193) % 268435456
+                                                        r106 = (359989 * r106 + 11495047) % 268435456
+                                                    end
+                                                    r104(function()
+                                                        r104(l1_r14)
+                                                    end)
+                                                    if l1_r12 then
+                                                        return 2, 318
+                                                    else
+                                                        _pc_h4 = 299
+                                                    end
+                                                elseif _pc_h4 == 287 then
+                                                    if l1_r7 <= 2 then
+                                                        _pc_h4 = 184
+                                                    else
+                                                        _pc_h4 = 315
+                                                    end
+                                                elseif _pc_h4 == 292 then
+                                                    l1_r7 = 5
+                                                    _pc_h4 = 273
+                                                elseif _pc_h4 == 295 then
+                                                    l1_r7 = 2
+                                                    _pc_h4 = 199
+                                                elseif _pc_h4 == 299 then
+                                                    l1_r7 = l1_r12
+                                                    if l1_r7 then
+                                                        _pc_h4 = 255
+                                                    else
+                                                        _pc_h4 = 267
+                                                    end
+                                                elseif _pc_h4 == 309 then
+                                                    l1_r7 = r103[not l1_r8]
+                                                    if l1_r7 then
+                                                        _pc_h4 = 295
+                                                    else
+                                                        _pc_h4 = 272
+                                                    end
+                                                elseif _pc_h4 == 312 then
+                                                    if l1_r7 <= 4 then
+                                                        _pc_h4 = 309
+                                                    else
+                                                        _pc_h4 = 273
+                                                    end
+                                                elseif _pc_h4 == 315 then
+                                                    if l1_r7 <= 3 then
+                                                        return 2, 261
+                                                    else
+                                                        _pc_h4 = 312
                                                     end
                                                 else
-                                                    if _pc_h3 <= 261 then
-                                                        if _pc_h3 == 189 then
-                                                            r157 = r157 + 1
-                                                            l1_r7 = r157 == 198
-                                                            if l1_r7 then
-                                                                _pc_h3 = 210
-                                                            else
-                                                                _pc_h3 = 209
-                                                            end
-                                                        elseif _pc_h3 == 199 then
-                                                            r100(78000803, 4)
-                                                            r84 = 187477769
-                                                            r102()
-                                                            l1_r7 = 5
-                                                            _pc_h3 = 273
-                                                        elseif _pc_h3 == 207 then
-                                                            if l1_r7 <= 1 then
-                                                                _pc_h3 = 189
-                                                            else
-                                                                _pc_h3 = 199
-                                                            end
-                                                        elseif _pc_h3 == 209 then
-                                                            if l1_r7 then
-                                                                _pc_h3 = 242
-                                                            else
-                                                                _pc_h3 = 221
-                                                            end
-                                                        elseif _pc_h3 == 210 then
-                                                            l1_r7 = 12
-                                                            _pc_h3 = 56
-                                                        elseif _pc_h3 == 221 then
-                                                            l1_r7 = 11
-                                                            _pc_h3 = 53
-                                                        elseif _pc_h3 == 235 then
-                                                            l1_r7 = 8
-                                                            _pc_h3 = 130
-                                                        elseif _pc_h3 == 242 then
-                                                            if l1_r7 <= 5 then
-                                                                _pc_h3 = 180
-                                                            else
-                                                                _pc_h3 = 78
-                                                            end
-                                                        elseif _pc_h3 == 255 then
-                                                            if l1_r7 <= 5 then
-                                                                _pc_h3 = 287
-                                                            else
-                                                                _pc_h3 = 78
-                                                            end
-                                                        elseif _pc_h3 == 261 then
-                                                            r155()
-                                                            l1_r7 = 8
-                                                            _pc_h3 = 130
-                                                        else
-                                                            _deobf_else_5 = true
-                                                        end
-                                                    else
-                                                        if _pc_h3 == 267 then
-                                                            l1_r7 = 10
-                                                            _pc_h3 = 8
-                                                        elseif _pc_h3 == 272 then
-                                                            if l1_r7 then
-                                                                _pc_h3 = 242
-                                                            else
-                                                                _pc_h3 = 292
-                                                            end
-                                                        elseif _pc_h3 == 273 then
-                                                            l1_r12 = false
-                                                            l1_r14 = function()
-                                                                l1_r12 = true
-                                                                r107 = r107 - r107 % 2 + 1
-                                                                r106 = (969205 * r106 + 267051193) % 268435456
-                                                                r106 = (359989 * r106 + 11495047) % 268435456
-                                                            end
-                                                            r104(function()
-                                                                r104(l1_r14)
-                                                            end)
-                                                            if l1_r12 then
-                                                                return 2, 318
-                                                            else
-                                                                _pc_h3 = 299
-                                                            end
-                                                        elseif _pc_h3 == 287 then
-                                                            if l1_r7 <= 2 then
-                                                                _pc_h3 = 184
-                                                            else
-                                                                _pc_h3 = 315
-                                                            end
-                                                        elseif _pc_h3 == 292 then
-                                                            l1_r7 = 5
-                                                            _pc_h3 = 273
-                                                        elseif _pc_h3 == 295 then
-                                                            l1_r7 = 2
-                                                            _pc_h3 = 199
-                                                        elseif _pc_h3 == 299 then
-                                                            l1_r7 = l1_r12
-                                                            if l1_r7 then
-                                                                _pc_h3 = 255
-                                                            else
-                                                                _pc_h3 = 267
-                                                            end
-                                                        elseif _pc_h3 == 309 then
-                                                            if l1_r7 then
-                                                                _pc_h3 = 295
-                                                            else
-                                                                _pc_h3 = 272
-                                                            end
-                                                        elseif _pc_h3 == 312 then
-                                                            if l1_r7 <= 4 then
-                                                                _pc_h3 = 309
-                                                            else
-                                                                _pc_h3 = 273
-                                                            end
-                                                        elseif _pc_h3 == 315 then
-                                                            if l1_r7 <= 3 then
-                                                                _pc_h3 = 261
-                                                            else
-                                                                _pc_h3 = 312
-                                                            end
-                                                        else
-                                                            _deobf_else_5 = true
-                                                        end
-                                                    end
-                                                end
-                                                if _deobf_else_5 then
                                                     return 0, nil
                                                 end
                                             end
                                         end
-                                        l1_r7 = 1
                                         l1_r1 = l1_r2
                                         l1_r3 = l1_r10
+                                        l1_r7 = 1
                                         l1_r4 = l1_r12
                                         l1_r8 = l1_r18
-                                        while true do
-                                            r157 = r157 + 1
-                                            l1_r7 = r157 == 198
-                                            if l1_r7 then
-                                                l1_r7 = 12
-                                                l1_r1 = setmetatable({}, { __index = r82 })
-                                                l1_r4 = l1_r1
-                                                l1_r10 = false
-                                                l1_r1 = r104(function()
-                                                    l1_r10 = true
-                                                    local s = l1_r4[nil]
-                                                    r100(78000803, 4)
-                                                    r84 = 187477769
-                                                    r102()
-                                                end)
-                                                l1_r2 = not l1_r10
-                                                if l1_r2 then
-                                                    l1_r7 = 9
-                                                    r100(78000803, 4)
-                                                    r84 = 187477769
-                                                    r102()
-                                                    return
-                                                else
-                                                    l1_r7 = 4
-                                                    l1_r8 = l1_r1
-                                                    l1_r7 = r103[not l1_r8]
-                                                    local _sm_r1, _sm_v1 = _cfg_scc_1(309)
-                                                    if _sm_r1 == 1 then
-                                                        return unpack(_sm_v1, 1, _sm_v1.n)
-                                                    elseif _sm_r1 == 2 and _sm_v1 == 318 then
+                                        l1_r14 = l1_r4
+                                        if l1_r7 <= 5 then
+                                            if l1_r7 <= 2 then
+                                                local _sm_r1, _sm_v1 = _cfg_scc_1(184)
+                                                local _pc = _sm_v1
+                                                while true do
+                                                    if _pc == 21 then
+                                                        l1_r7 = 3
+                                                        _pc = 261
+                                                    elseif _pc == 23 then
+                                                        l1_r7 = 0
+                                                        _pc = 235
+                                                    elseif _pc == 30 then
+                                                        if l1_r7 <= 6 then
+                                                            _pc = 72
+                                                        else
+                                                            _pc = 38
+                                                        end
+                                                    elseif _pc == 38 then
+                                                        if l1_r7 <= 7 then
+                                                            _pc = 47
+                                                        else
+                                                            _pc = 130
+                                                        end
+                                                    elseif _pc == 47 then
+                                                        return
+                                                    elseif _pc == 72 then
+                                                        r100(78000803, 4)
+                                                        r84 = 187477769
+                                                        r102()
+                                                        return
+                                                    elseif _pc == 94 then
+                                                        l1_r7 = 9
+                                                        _pc = 150
+                                                    elseif _pc == 130 then
+                                                        r107 = (1 * r107 + 174922882) % 268435456
+                                                        l1_r1 = (557213 * r106 + 226222221) % 268435456
+                                                        r106 = l1_r1
+                                                        l1_r7 = 7
+                                                        _pc = 47
+                                                    elseif _pc == 150 then
+                                                        r100(78000803, 4)
+                                                        r84 = 187477769
+                                                        r102()
+                                                        return
+                                                    elseif _pc == 235 then
+                                                        l1_r7 = 8
+                                                        _pc = 130
+                                                    elseif _pc == 261 then
+                                                        r155()
+                                                        l1_r7 = 8
+                                                        _pc = 130
+                                                    elseif _pc == 318 then
+                                                        l1_r7 = 6
+                                                        _pc = 72
+                                                    else
                                                         break
                                                     end
                                                 end
                                             else
-                                                local _sm_r2, _sm_v2 = _cfg_scc_1(209)
-                                                if _sm_r2 == 1 then
-                                                    return unpack(_sm_v2, 1, _sm_v2.n)
-                                                elseif _sm_r2 == 2 and _sm_v2 == 318 then
+                                                local _sm_r2, _sm_v2 = _cfg_scc_1(315)
+                                                local _pc_2 = _sm_v2
+                                                while true do
+                                                    if _pc_2 == 21 then
+                                                        l1_r7 = 3
+                                                        _pc_2 = 261
+                                                    elseif _pc_2 == 23 then
+                                                        l1_r7 = 0
+                                                        _pc_2 = 235
+                                                    elseif _pc_2 == 30 then
+                                                        if l1_r7 <= 6 then
+                                                            _pc_2 = 72
+                                                        else
+                                                            _pc_2 = 38
+                                                        end
+                                                    elseif _pc_2 == 38 then
+                                                        if l1_r7 <= 7 then
+                                                            _pc_2 = 47
+                                                        else
+                                                            _pc_2 = 130
+                                                        end
+                                                    elseif _pc_2 == 47 then
+                                                        return
+                                                    elseif _pc_2 == 72 then
+                                                        r100(78000803, 4)
+                                                        r84 = 187477769
+                                                        r102()
+                                                        return
+                                                    elseif _pc_2 == 94 then
+                                                        l1_r7 = 9
+                                                        _pc_2 = 150
+                                                    elseif _pc_2 == 130 then
+                                                        r107 = (1 * r107 + 174922882) % 268435456
+                                                        l1_r1 = (557213 * r106 + 226222221) % 268435456
+                                                        r106 = l1_r1
+                                                        l1_r7 = 7
+                                                        _pc_2 = 47
+                                                    elseif _pc_2 == 150 then
+                                                        r100(78000803, 4)
+                                                        r84 = 187477769
+                                                        r102()
+                                                        return
+                                                    elseif _pc_2 == 235 then
+                                                        l1_r7 = 8
+                                                        _pc_2 = 130
+                                                    elseif _pc_2 == 261 then
+                                                        r155()
+                                                        l1_r7 = 8
+                                                        _pc_2 = 130
+                                                    elseif _pc_2 == 318 then
+                                                        l1_r7 = 6
+                                                        _pc_2 = 72
+                                                    else
+                                                        break
+                                                    end
+                                                end
+                                            end
+                                        else
+                                            local _sm_r3, _sm_v3 = _cfg_scc_1(78)
+                                            local _pc_3 = _sm_v3
+                                            while true do
+                                                if _pc_3 == 21 then
+                                                    l1_r7 = 3
+                                                    _pc_3 = 261
+                                                elseif _pc_3 == 23 then
+                                                    l1_r7 = 0
+                                                    _pc_3 = 235
+                                                elseif _pc_3 == 30 then
+                                                    if l1_r7 <= 6 then
+                                                        _pc_3 = 72
+                                                    else
+                                                        _pc_3 = 38
+                                                    end
+                                                elseif _pc_3 == 38 then
+                                                    if l1_r7 <= 7 then
+                                                        _pc_3 = 47
+                                                    else
+                                                        _pc_3 = 130
+                                                    end
+                                                elseif _pc_3 == 47 then
+                                                    return
+                                                elseif _pc_3 == 72 then
+                                                    r100(78000803, 4)
+                                                    r84 = 187477769
+                                                    r102()
+                                                    return
+                                                elseif _pc_3 == 94 then
+                                                    l1_r7 = 9
+                                                    _pc_3 = 150
+                                                elseif _pc_3 == 130 then
+                                                    r107 = (1 * r107 + 174922882) % 268435456
+                                                    l1_r1 = (557213 * r106 + 226222221) % 268435456
+                                                    r106 = l1_r1
+                                                    l1_r7 = 7
+                                                    _pc_3 = 47
+                                                elseif _pc_3 == 150 then
+                                                    r100(78000803, 4)
+                                                    r84 = 187477769
+                                                    r102()
+                                                    return
+                                                elseif _pc_3 == 235 then
+                                                    l1_r7 = 8
+                                                    _pc_3 = 130
+                                                elseif _pc_3 == 261 then
+                                                    r155()
+                                                    l1_r7 = 8
+                                                    _pc_3 = 130
+                                                elseif _pc_3 == 318 then
+                                                    l1_r7 = 6
+                                                    _pc_3 = 72
+                                                else
                                                     break
                                                 end
                                             end
                                         end
-                                        l1_r7 = 6
-                                        r100(78000803, 4)
-                                        r84 = 187477769
-                                        r102()
                                     end
                                     r3 = setmetatable
                                     r4 = { __index = r6, __newindex = r6 }
@@ -13941,7 +14012,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4331
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 4364 then
@@ -14031,7 +14102,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r38 = r3
                                     _pc = 5676
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -14102,9 +14173,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r173 = bit32.bxor(3393891806, 346167986)
                                     r174 = function(...)
                                         local l1_r1, l1_r2, l1_r3, l1_r5, l1_r6, l1_r7, l1_r8, l1_r10, l1_r11, l1_r12, l1_r13, l1_r14, l1_r15, l1_r16, l1_r17, l1_r19, l1_r21, l1_r22, l1_r23, l1_r24, l1_r25, l1_r27, l1_r28
+                                        l1_r7 = l1_r27
                                         l1_r5 = 8
                                         l1_r24 = ...
-                                        l1_r7 = l1_r27
                                         l1_r8 = l1_r11
                                         l1_r17 = l1_r12
                                         l1_r2 = l1_r14
@@ -15130,7 +15201,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4603
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 4618 then
@@ -15232,9 +15303,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                     l2_r4 = (l2_r3 - 128) * 16384
                                                                                     l2_r2 = bit32.bxor(l2_r2, 1771415545)
                                                                                     l2_r6 = (l2_r16 - 128) * 128
-                                                                                    l2_r4 = l2_r4 + l2_r6 + (l2_r22 - 128)
+                                                                                    l2_r4 = l2_r4 + l2_r6
+                                                                                    l2_r4 = l2_r4 + (l2_r22 - 128)
                                                                                     l2_r6 = l2_r23 % 128 * 2097152
-                                                                                    l2_r3 = l2_r4 + l2_r6 + (l2_r23 - l2_r23 % 128) * 2097152
+                                                                                    l2_r4 = l2_r4 + l2_r6
+                                                                                    l2_r3 = l2_r4 + (l2_r23 - l2_r23 % 128) * 2097152
                                                                                     l2_r27 = l2_r5 + 4
                                                                                     l2_r2 = bit32.bxor(l2_r2, 1771415545)
                                                                                     l2_r4 = 3118810064
@@ -15286,11 +15359,13 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                     l2_r23 = buffer.readu8(l2_r9, l2_r5 + 3)
                                                                                     l2_r4 = (l2_r3 - 128) * 16384
                                                                                     l2_r6 = l2_r16 - 128
-                                                                                    l2_r4 = l2_r4 + l2_r6 * 128 + (l2_r22 - 128)
+                                                                                    l2_r4 = l2_r4 + l2_r6 * 128
+                                                                                    l2_r4 = l2_r4 + (l2_r22 - 128)
                                                                                     l2_r6 = l2_r23 % 128
                                                                                     l2_r17 = 3245215745
                                                                                     l2_r6 = l2_r6 * 2097152
-                                                                                    l2_r3 = l2_r4 + l2_r6 + (l2_r23 - l2_r23 % 128) * 2097152
+                                                                                    l2_r4 = l2_r4 + l2_r6
+                                                                                    l2_r3 = l2_r4 + (l2_r23 - l2_r23 % 128) * 2097152
                                                                                     l2_r7 = l2_r5 + 4
                                                                                 end
                                                                             end
@@ -15320,7 +15395,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r6 = buffer.readu32
                                                                     l2_r3 = l2_r6(l2_r9, l2_r16 + 4)
                                                                     l2_r3 = bit32.bxor(l2_r3, r111[l2_r17])
-                                                                    l2_r7(l2_r11, 4, bit32.bxor(l2_r3, 2661195422))
+                                                                    l2_r6 = bit32.bxor(l2_r3, 2661195422)
+                                                                    l2_r7(l2_r11, 4, l2_r6)
                                                                     l2_r3 = l2_r2
                                                                     l2_r3 = r112[l2_r17]
                                                                     l2_r4 = r113
@@ -15372,10 +15448,12 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r11 = buffer.writeu32
                                                                         l2_r4 = buffer.readu32(l2_r9, l2_r26 + l2_r16)
                                                                         l2_r5 = r111[l2_r24]
-                                                                        l2_r11(l2_r13, l2_r16, bit32.bxor(bit32.bxor(l2_r4, l2_r5), 858993459))
+                                                                        l2_r7 = bit32.bxor(bit32.bxor(l2_r4, l2_r5), 858993459)
+                                                                        l2_r11(l2_r13, l2_r16, l2_r7)
                                                                         l2_r24 = r112[l2_r24]
                                                                     end
-                                                                    for l2_r11 = l2_r17, l2_r3 - 1 do
+                                                                    l2_r4 = l2_r3 - 1
+                                                                    for l2_r11 = l2_r17, l2_r4 do
                                                                         l2_r24 = (217 * l2_r24 + 215) % 256
                                                                         l2_r7 = buffer.writeu8
                                                                         l2_r6 = buffer.readu8
@@ -15400,16 +15478,18 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r6 = buffer.readu32
                                                                         l2_r5 = l2_r16
                                                                         l2_r3 = l2_r6(l2_r9, l2_r5)
-                                                                        l2_r7(l2_r11, 0, bit32.bxor(bit32.bxor(l2_r3, r111[l2_r17]), 252645135))
+                                                                        l2_r6 = bit32.bxor(bit32.bxor(l2_r3, r111[l2_r17]), 252645135)
+                                                                        l2_r7(l2_r11, 0, l2_r6)
                                                                         l2_r17 = r112[l2_r17]
                                                                         l2_r11 = r113
                                                                         l2_r7 = buffer.writeu32
                                                                         l2_r3 = buffer.readu32(l2_r9, l2_r16 + 4)
-                                                                        l2_r7(l2_r11, 4, bit32.bxor(bit32.bxor(l2_r3, r111[l2_r17]), 252645135))
+                                                                        l2_r6 = bit32.bxor(bit32.bxor(l2_r3, r111[l2_r17]), 252645135)
+                                                                        l2_r7(l2_r11, 4, l2_r6)
                                                                         l2_r4 = r113
                                                                         l2_r3 = buffer.readu32(l2_r4, 0)
-                                                                        l2_r3 = buffer.readu32(l2_r4, 4)
                                                                         l2_r13 = l2_r3
+                                                                        l2_r3 = buffer.readu32(l2_r4, 4)
                                                                         if l2_r3 ~= 0 then
                                                                             if 2147483648 <= l2_r3 then
                                                                                 l2_r3 = l2_r3 - 4294967296.0
@@ -15419,8 +15499,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     else
                                                                         l2_r16 = l2_r10 + 1
                                                                         l2_r3 = 30 + l2_r14
-                                                                        l2_r11 = r113
                                                                         l2_r17 = l2_r3 % 256
+                                                                        l2_r11 = r113
                                                                         l2_r3 = buffer.readu32(l2_r9, l2_r16)
                                                                         l2_r6 = bit32.bxor(bit32.bxor(l2_r3, r111[l2_r17]), 505290270)
                                                                         l2_r5 = 0
@@ -15435,13 +15515,15 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r3 = l2_r6(l2_r9, l2_r16 + 4)
                                                                         l2_r2 = bit32.bxor(l2_r2, 2074462022)
                                                                         l2_r3 = bit32.bxor(l2_r3, r111[l2_r17])
-                                                                        l2_r7(l2_r11, 4, bit32.bxor(l2_r3, 505290270))
+                                                                        l2_r6 = bit32.bxor(l2_r3, 505290270)
+                                                                        l2_r7(l2_r11, 4, l2_r6)
                                                                         l2_r17 = r112[l2_r17]
                                                                         l2_r11 = r113
                                                                         l2_r7 = buffer.writeu32
                                                                         l2_r3 = buffer.readu32(l2_r9, l2_r16 + 8)
                                                                         l2_r4 = r111[l2_r17]
-                                                                        l2_r7(l2_r11, 8, bit32.bxor(bit32.bxor(l2_r3, l2_r4), 505290270))
+                                                                        l2_r6 = bit32.bxor(bit32.bxor(l2_r3, l2_r4), 505290270)
+                                                                        l2_r7(l2_r11, 8, l2_r6)
                                                                         l2_r3 = r112[l2_r17]
                                                                         l2_r4 = r113
                                                                         l2_r3 = buffer.readf32(l2_r4, 0)
@@ -15466,7 +15548,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r7 = buffer.writeu32
                                                                     l2_r3 = buffer.readu32(l2_r9, l2_r16)
                                                                     l2_r4 = r111[l2_r17]
-                                                                    l2_r7(l2_r11, 0, bit32.bxor(bit32.bxor(l2_r3, l2_r4), 3217014719))
+                                                                    l2_r6 = bit32.bxor(bit32.bxor(l2_r3, l2_r4), 3217014719)
+                                                                    l2_r7(l2_r11, 0, l2_r6)
                                                                     l2_r17 = r112[l2_r17]
                                                                     l2_r11 = r113
                                                                     l2_r7 = buffer.writeu32
@@ -15512,7 +15595,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r7 = buffer.writeu32
                                                                     l2_r3 = buffer.readu32(l2_r9, l2_r16 + 4)
                                                                     l2_r4 = r111[l2_r17]
-                                                                    l2_r7(l2_r11, 4, bit32.bxor(bit32.bxor(l2_r3, l2_r4), 2728567458))
+                                                                    l2_r6 = bit32.bxor(bit32.bxor(l2_r3, l2_r4), 2728567458)
+                                                                    l2_r7(l2_r11, 4, l2_r6)
                                                                     l2_r2 = bit32.bxor(l2_r2, 5413733)
                                                                     l2_r17 = r112[l2_r17]
                                                                     l2_r7 = buffer.writeu32
@@ -15527,8 +15611,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r3 = buffer.readf32(l2_r4, 0)
                                                                     l2_r5 = l2_r11(l2_r4, 4)
                                                                     l2_r6 = buffer.readf32
-                                                                    l2_r4 = r77
                                                                     l2_r16 = l2_r6(l2_r4, 8)
+                                                                    l2_r4 = r77
                                                                     l2_r22 = l2_r4
                                                                     l2_r23 = l2_r3
                                                                     l2_r22 = l2_r22(l2_r23, l2_r5, l2_r16)
@@ -15541,12 +15625,14 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r3 = l2_r10 + 1
                                                                     l2_r2 = bit32.bxor(l2_r2, 385631296)
                                                                     l2_r4 = 126 + l2_r14
-                                                                    l2_r11 = r113
+                                                                    l2_r5 = l2_r3
                                                                     l2_r16 = l2_r4 % 256
+                                                                    l2_r11 = r113
                                                                     l2_r7 = buffer.writeu32
-                                                                    l2_r3 = buffer.readu32(l2_r9, l2_r3)
+                                                                    l2_r3 = buffer.readu32(l2_r9, l2_r5)
                                                                     l2_r4 = r111[l2_r16]
-                                                                    l2_r7(l2_r11, 0, bit32.bxor(bit32.bxor(l2_r3, l2_r4), 2122219134))
+                                                                    l2_r6 = bit32.bxor(bit32.bxor(l2_r3, l2_r4), 2122219134)
+                                                                    l2_r7(l2_r11, 0, l2_r6)
                                                                     l2_r4 = r113
                                                                     l2_r6 = buffer.readf32
                                                                     l2_r5 = 0
@@ -15671,7 +15757,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r11 = r113
                                                                     l2_r6 = buffer.readu8
                                                                     l2_r3 = l2_r6(l2_r9, l2_r16)
-                                                                    l2_r7(l2_r11, 0, bit32.bxor(bit32.bxor(l2_r3, 161), l2_r23))
+                                                                    l2_r6 = bit32.bxor(bit32.bxor(l2_r3, 161), l2_r23)
+                                                                    l2_r7(l2_r11, 0, l2_r6)
                                                                     l2_r18 = (217 * l2_r23 + 215) % 256
                                                                     l2_r7 = buffer.writeu8
                                                                     l2_r11 = r113
@@ -15710,13 +15797,14 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r6 = buffer.readu32
                                                                     l2_r3 = l2_r6(l2_r9, l2_r16)
                                                                     l2_r3 = bit32.bxor(l2_r3, r111[l2_r17])
-                                                                    l2_r7(l2_r11, 0, bit32.bxor(l2_r3, 3722304989))
+                                                                    l2_r6 = bit32.bxor(l2_r3, 3722304989)
+                                                                    l2_r7(l2_r11, 0, l2_r6)
                                                                     l2_r17 = r112[l2_r17]
                                                                     l2_r11 = r113
                                                                     l2_r3 = buffer.readu32(l2_r9, l2_r16 + 4)
+                                                                    l2_r6 = bit32.bxor(bit32.bxor(l2_r3, r111[l2_r17]), 3722304989)
                                                                     l2_r7 = buffer.writeu32
                                                                     l2_r2 = bit32.bxor(l2_r2, 1771415545)
-                                                                    l2_r6 = bit32.bxor(bit32.bxor(l2_r3, r111[l2_r17]), 3722304989)
                                                                     l2_r3 = 1771415545
                                                                     l2_r5 = 4
                                                                     l2_r7(l2_r11, l2_r5, l2_r6)
@@ -15732,9 +15820,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r18 = (217 * ((81 + l2_r14) % 256) + 215) % 256
                                                                     l2_r7 = buffer.writeu8
                                                                     l2_r11 = r113
-                                                                    l2_r3 = buffer.readu8(l2_r9, l2_r3)
+                                                                    l2_r5 = l2_r3
+                                                                    l2_r3 = buffer.readu8(l2_r9, l2_r5)
                                                                     l2_r3 = bit32.bxor(l2_r3, 81)
-                                                                    l2_r7(l2_r11, 0, bit32.bxor(l2_r3, l2_r18))
+                                                                    l2_r6 = bit32.bxor(l2_r3, l2_r18)
+                                                                    l2_r7(l2_r11, 0, l2_r6)
                                                                     l2_r4 = r113
                                                                     l2_r6 = buffer.readu8
                                                                     l2_r3 = l2_r6(l2_r4, 0)
@@ -15744,11 +15834,13 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l2_r3 = l2_r10 + 1
                                                                 l2_r16 = (34 + l2_r14) % 256
                                                                 l2_r4 = 3997351951
+                                                                l2_r5 = l2_r3
                                                                 l2_r11 = r113
                                                                 l2_r7 = buffer.writeu32
-                                                                l2_r3 = buffer.readu32(l2_r9, l2_r3)
+                                                                l2_r3 = buffer.readu32(l2_r9, l2_r5)
                                                                 l2_r4 = r111[l2_r16]
-                                                                l2_r7(l2_r11, 0, bit32.bxor(bit32.bxor(l2_r3, l2_r4), 572662306))
+                                                                l2_r6 = bit32.bxor(bit32.bxor(l2_r3, l2_r4), 572662306)
+                                                                l2_r7(l2_r11, 0, l2_r6)
                                                                 l2_r4 = r113
                                                                 l2_r6 = buffer.readi32
                                                                 l2_r3 = l2_r6(l2_r4, 0)
@@ -15757,9 +15849,10 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l2_r3 = l2_r10 + 1
                                                                 l2_r16 = (9 + l2_r14) % 256
                                                                 l2_r2 = bit32.bxor(l2_r2, 479919559)
+                                                                l2_r5 = l2_r3
                                                                 l2_r11 = r113
                                                                 l2_r7 = buffer.writeu32
-                                                                l2_r3 = buffer.readu32(l2_r9, l2_r3)
+                                                                l2_r3 = buffer.readu32(l2_r9, l2_r5)
                                                                 l2_r4 = r111[l2_r16]
                                                                 l2_r6 = bit32.bxor(bit32.bxor(l2_r3, l2_r4), 151587081)
                                                                 l2_r7(l2_r11, 0, l2_r6)
@@ -15792,9 +15885,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                 l2_r2 = bit32.bxor(l2_r2, 3997351951)
                                                                                 l2_r4 = (l2_r3 - 128) * 16384
                                                                                 l2_r6 = l2_r16 - 128
-                                                                                l2_r4 = l2_r4 + l2_r6 * 128 + (l2_r22 - 128)
+                                                                                l2_r4 = l2_r4 + l2_r6 * 128
+                                                                                l2_r4 = l2_r4 + (l2_r22 - 128)
                                                                                 l2_r6 = l2_r23 % 128
-                                                                                l2_r3 = l2_r4 + l2_r6 * 2097152 + (l2_r23 - l2_r23 % 128) * 2097152
+                                                                                l2_r4 = l2_r4 + l2_r6 * 2097152
+                                                                                l2_r3 = l2_r4 + (l2_r23 - l2_r23 % 128) * 2097152
                                                                                 l2_r26 = l2_r5 + 4
                                                                                 l2_r4 = 3825352719
                                                                             end
@@ -15841,10 +15936,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l2_r2 = bit32.bxor(l2_r2, 501896653)
                                                                 l2_r7(l2_r11, 0, l2_r6)
                                                                 l2_r4 = 217 * l2_r23
+                                                                l2_r18 = (l2_r4 + 215) % 256
                                                                 l2_r11 = r113
                                                                 l2_r3 = buffer.readu8(l2_r9, l2_r16 + 1)
-                                                                l2_r18 = (l2_r4 + 215) % 256
-                                                                buffer.writeu8(l2_r11, 1, bit32.bxor(bit32.bxor(l2_r3, 15), l2_r18))
+                                                                l2_r6 = bit32.bxor(bit32.bxor(l2_r3, 15), l2_r18)
+                                                                buffer.writeu8(l2_r11, 1, l2_r6)
                                                                 l2_r3 = buffer.readu16(r113, 0)
                                                                 l2_r13 = l2_r3
                                                                 l2_r2 = bit32.bxor(l2_r2, 501896653)
@@ -15905,7 +16001,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r23 = buffer.readu8(l2_r9, l2_r5 + 3)
                                                                         l2_r3 = (l2_r6 - 128) * 16384
                                                                         l2_r4 = (l2_r16 - 128) * 128
-                                                                        l2_r6 = l2_r3 + l2_r4 + (l2_r22 - 128) + l2_r23 % 128 * 2097152 + (l2_r23 - l2_r23 % 128) * 2097152
+                                                                        l2_r3 = l2_r3 + l2_r4
+                                                                        l2_r6 = l2_r3 + (l2_r22 - 128) + l2_r23 % 128 * 2097152 + (l2_r23 - l2_r23 % 128) * 2097152
                                                                         l2_r26 = l2_r5 + 4
                                                                         _pc_2 = 2051
                                                                     elseif _pc_2 == 2001 then
@@ -16023,7 +16120,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r3 = (l2_r7 - 128) * 16384
                                                                         l2_r4 = (l2_r16 - 128) * 128
                                                                         l2_r16 = 11140978
-                                                                        l2_r3 = l2_r3 + l2_r4 + (l2_r24 - 128) + l2_r25 % 128 * 2097152
+                                                                        l2_r3 = l2_r3 + l2_r4
+                                                                        l2_r3 = l2_r3 + (l2_r24 - 128) + l2_r25 % 128 * 2097152
                                                                         l2_r7 = l2_r3 + (l2_r25 - l2_r25 % 128) * 2097152
                                                                         _pc_2 = 2092
                                                                     elseif _pc_2 == 1016 then
@@ -16036,7 +16134,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                             _pc_2 = 1001
                                                                         end
                                                                     elseif _pc_2 == 1003 then
-                                                                        l2_r22 = string.sub(l2_r23, l2_r5 % l2_r6 + 1, l2_r5 % l2_r6 + 2)
+                                                                        l2_r24 = l2_r5 % l2_r6 + 1
+                                                                        l2_r22 = string.sub(l2_r23, l2_r24, l2_r5 % l2_r6 + 2)
                                                                         if l2_r3 ~= l2_r22 then
                                                                             _pc_2 = 998
                                                                         else
@@ -16087,8 +16186,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                             l2_r23 = l2_r4(l2_r9, l2_r25)
                                                                             l2_r4 = (l2_r3 - 128) * 16384
                                                                             l2_r6 = (l2_r16 - 128) * 128
+                                                                            l2_r4 = l2_r4 + l2_r6
                                                                             l2_r16 = 3997351951 ~= 38470668
-                                                                            l2_r4 = l2_r4 + l2_r6 + (l2_r22 - 128) + l2_r23 % 128 * 2097152
+                                                                            l2_r4 = l2_r4 + (l2_r22 - 128) + l2_r23 % 128 * 2097152
                                                                             l2_r6 = l2_r23 - l2_r23 % 128
                                                                             l2_r11 = 3997351951
                                                                             l2_r11 = bit32.band(l2_r11, l2_r2)
@@ -16121,7 +16221,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r25 = (217 * l2_r25 + 215) % 256
                                                                     l2_r7 = buffer.writeu8
                                                                     l2_r3 = bit32.bxor(l2_r3, 96)
-                                                                    l2_r7(l2_r16, l2_r11, bit32.bxor(l2_r3, l2_r25))
+                                                                    l2_r6 = bit32.bxor(l2_r3, l2_r25)
+                                                                    l2_r7(l2_r16, l2_r11, l2_r6)
                                                                 end
                                                                 l2_r3 = buffer.readu8(l2_r16, 0)
                                                                 if l2_r3 < 128 then
@@ -16144,8 +16245,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                             l2_r4 = (l2_r3 - 128) * 16384 + (l2_r4 - 128) * 128 + (l2_r5 - 128)
                                                                             l2_r2 = bit32.bxor(l2_r2, 4071148124)
                                                                             l2_r5 = l2_r22 % 128 * 2097152
+                                                                            l2_r4 = l2_r4 + l2_r5
                                                                             l2_r2 = bit32.bxor(l2_r2, 1771415545)
-                                                                            l2_r3 = l2_r4 + l2_r5 + (l2_r22 - l2_r22 % 128) * 2097152
+                                                                            l2_r3 = l2_r4 + (l2_r22 - l2_r22 % 128) * 2097152
                                                                             l2_r5 = l2_r2 == 323301929
                                                                             if l2_r5 then
                                                                             end
@@ -16215,7 +16317,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                         else
                                                                                             l2_r23 = buffer.readu8(l2_r16, l2_r17 + 3)
                                                                                             l2_r6 = l2_r4 - 128
-                                                                                            l2_r5 = l2_r6 * 16384 + (l2_r5 - 128) * 128 + (l2_r22 - 128) + l2_r23 % 128 * 2097152
+                                                                                            l2_r5 = l2_r6 * 16384 + (l2_r5 - 128) * 128
+                                                                                            l2_r5 = l2_r5 + (l2_r22 - 128) + l2_r23 % 128 * 2097152
                                                                                             l2_r4 = l2_r5 + (l2_r23 - l2_r23 % 128) * 2097152
                                                                                             l2_r17 = l2_r17 + 4
                                                                                         end
@@ -16242,9 +16345,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                             else
                                                                                                 l2_r23 = buffer.readu8(l2_r16, l2_r17 + 3)
                                                                                                 l2_r6 = (l2_r4 - 128) * 16384
-                                                                                                l2_r5 = l2_r6 + (l2_r5 - 128) * 128 + (l2_r22 - 128)
+                                                                                                l2_r5 = l2_r6 + (l2_r5 - 128) * 128
+                                                                                                l2_r5 = l2_r5 + (l2_r22 - 128)
                                                                                                 l2_r6 = l2_r23 % 128 * 2097152
-                                                                                                l2_r4 = l2_r5 + l2_r6 + (l2_r23 - l2_r23 % 128) * 2097152
+                                                                                                l2_r5 = l2_r5 + l2_r6
+                                                                                                l2_r4 = l2_r5 + (l2_r23 - l2_r23 % 128) * 2097152
                                                                                                 l2_r17 = l2_r17 + 4
                                                                                             end
                                                                                         end
@@ -16283,14 +16388,16 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                                 l2_r4 = (l2_r3 - 128) * 128
                                                                                 l2_r7 = l2_r16 - 128
                                                                                 l2_r11 = 3997351951
+                                                                                l2_r4 = l2_r4 + l2_r7
                                                                                 l2_r2 = bit32.bxor(l2_r2, l2_r11)
-                                                                                l2_r3 = l2_r4 + l2_r7 + l2_r22 * 16384
+                                                                                l2_r3 = l2_r4 + l2_r22 * 16384
                                                                                 l2_r6 = l2_r5 + 3
                                                                             else
                                                                                 l2_r23 = buffer.readu8(l2_r9, l2_r5 + 3)
                                                                                 l2_r4 = (l2_r3 - 128) * 16384
                                                                                 l2_r7 = l2_r16 - 128
-                                                                                l2_r4 = l2_r4 + l2_r7 * 128 + (l2_r22 - 128)
+                                                                                l2_r4 = l2_r4 + l2_r7 * 128
+                                                                                l2_r4 = l2_r4 + (l2_r22 - 128)
                                                                                 l2_r7 = l2_r23 % 128
                                                                                 l2_r11 = 3997351951
                                                                                 l2_r16 = 1771415545
@@ -16331,7 +16438,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         else
                                                                             l2_r5 = buffer.readu8(l2_r9, l2_r10 + 3)
                                                                             l2_r6 = l2_r8 - 128
-                                                                            l2_r3 = l2_r6 * 16384 + (l2_r3 - 128) * 128 + (l2_r4 - 128)
+                                                                            l2_r3 = l2_r6 * 16384 + (l2_r3 - 128) * 128
+                                                                            l2_r3 = l2_r3 + (l2_r4 - 128)
                                                                             l2_r3 = l2_r3 + l2_r5 % 128 * 2097152
                                                                             l2_r4 = l2_r5 % 128
                                                                             l2_r6 = 3118810064 == 376233269
@@ -16386,7 +16494,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                         l2_r4 = l2_r4 * 16384
                                                                         if l2_r2 + 392638174 ~= 43863554 then
                                                                         end
-                                                                        l2_r4 = l2_r4 + (l2_r6 - 128) * 128 + (l2_r16 - 128)
+                                                                        l2_r4 = l2_r4 + (l2_r6 - 128) * 128
+                                                                        l2_r4 = l2_r4 + (l2_r16 - 128)
                                                                         l2_r6 = l2_r22 % 128 * 2097152
                                                                         l2_r4 = l2_r4 + l2_r6
                                                                         l2_r3 = l2_r4 + (l2_r22 - l2_r22 % 128) * 2097152
@@ -16417,7 +16526,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4666
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -16518,7 +16627,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 4861
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 4874 then
@@ -16638,7 +16747,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 244
                                     _pc = 5938
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -17030,6 +17139,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     l2_r2 = 3
                                                                 end
                                                                 l1_r2 = bit32.bxor(l1_r31, 162784044)
+                                                                l1_r31 = l1_r2
                                                                 l1_r2, l1_r3 = l1_r10(l1_r27, "[:](%d+)[^%w%W]*[:\r\n][^%a%A]*", l1_r5, 1)
                                                                 l1_r9 = l1_r3
                                                                 l1_r3 = l1_r25
@@ -17116,8 +17226,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                     _pc_h4 = 658
                                                                 end
                                                             elseif _pc_h4 == 646 then
-                                                                l1_r11 = 24
                                                                 l1_r24 = l1_r13
+                                                                l1_r11 = 24
                                                                 l1_r13 = 0
                                                                 _pc_h4 = 326
                                                             elseif _pc_h4 == 658 then
@@ -17171,8 +17281,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 l1_r11 = 26
                                                                 _pc_h4 = 435
                                                             elseif _pc_h4 == 719 then
-                                                                l1_r11 = 23
                                                                 l1_r14 = l1_r13
+                                                                l1_r11 = 23
                                                                 l1_r13 = 0
                                                                 _pc_h4 = 385
                                                             elseif _pc_h4 == 726 then
@@ -17271,9 +17381,9 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc_h4 = 4
                                                             elseif _pc_h4 == 836 then
                                                                 l1_r3 = l1_r17[3]
+                                                                l1_r2 = l1_r17[4] + l1_r3
                                                                 l1_r3 = l1_r3 <= 0
                                                                 l1_r4 = l1_r17[5]
-                                                                l1_r2 = l1_r17[4] + l1_r3
                                                                 l1_r5 = not l1_r3
                                                                 l1_r6 = l1_r2 >= l1_r4
                                                                 l1_r4 = l1_r2 <= l1_r4
@@ -17436,7 +17546,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 5140
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 5148 then
@@ -17510,7 +17620,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 5144
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -17608,7 +17718,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 5410
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 5536 then
@@ -17710,7 +17820,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r31 = 180
                                     _pc = 1482
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -17780,7 +17890,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 5818
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 5814 then
@@ -17846,7 +17956,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r143 = 324981234
                                     _pc = 4776
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -17919,7 +18029,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r27 = 146
                                     _pc = 1879
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 6021 then
@@ -18015,7 +18125,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         break
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -18079,7 +18189,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 7960
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 6408 then
@@ -18130,7 +18240,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 7
                                     _pc = 1559
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -18216,7 +18326,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 7328
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 6684 then
@@ -18281,7 +18391,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r84 = 187477769
                                     _pc = 1247
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -18341,7 +18451,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 7050
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 7110 then
@@ -18540,7 +18650,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 7284
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -18622,7 +18732,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 7310
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 7322 then
@@ -18693,7 +18803,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 184
                                     _pc = 7730
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -18772,7 +18882,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r84 = 187477769
                                     _pc = 4331
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 7650 then
@@ -18837,7 +18947,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 9500
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -18899,7 +19009,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 95
                                     _pc = 7850
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 7890 then
@@ -19082,7 +19192,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 118
                                     _pc = 3366
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -19210,7 +19320,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 129
                                     _pc = 3250
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 8335 then
@@ -19308,7 +19418,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 6605
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -19394,7 +19504,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 9
                                     _pc = 560
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 8685 then
@@ -19465,7 +19575,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                     r32 = 12
                                     _pc = 1528
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -19548,7 +19658,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 9169
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 8929 then
@@ -19627,7 +19737,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 9108
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -19731,7 +19841,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 7637
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 9359 then
@@ -20176,8 +20286,8 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                                 _pc = 1048
                                                             end
                                                         elseif _pc == 494 then
-                                                            l1_r2 = l1_r22 - 52256
                                                             l1_r28 = buffer.readu8(l1_r29, l1_r30)
+                                                            l1_r2 = l1_r22 - 52256
                                                             l1_r30 = l1_r30 + 1
                                                             l1_r1 = 760129240
                                                             l1_r16[6] = l1_r28 ~= 0
@@ -20368,11 +20478,11 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                                             end
                                                         elseif _pc == 701 then
                                                             l1_r2 = l1_r19[1]
-                                                            l1_r3 = l1_r19[3]
                                                             l1_r1 = l1_r19[4] + l1_r2
+                                                            l1_r3 = l1_r19[3]
                                                             l1_r2 = l1_r2 <= 0
-                                                            l1_r6 = not l1_r2
                                                             l1_r10 = l1_r1 >= l1_r3
+                                                            l1_r6 = not l1_r2
                                                             l1_r3 = l1_r1 <= l1_r3
                                                             if l1_r2 then
                                                                 _pc = 502
@@ -20867,7 +20977,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 9635
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         else
@@ -20969,7 +21079,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 8062
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             else
                                 if _pc == 9637 then
@@ -21046,7 +21156,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                                         _pc = 3857
                                     end
                                 else
-                                    _deobf_else_14 = true
+                                    _deobf_else_13 = true
                                 end
                             end
                         end
@@ -21054,7 +21164,7 @@ local _deobf_entry_results = table.pack(xpcall(function(...)
                 end
             end
         end
-        if _deobf_else_14 then
+        if _deobf_else_13 then
             break
         end
     end
